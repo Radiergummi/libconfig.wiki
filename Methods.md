@@ -78,7 +78,7 @@ $config->erase('app.server.port');
 # add
 Adds another array to the configuration. The data is merged, which means that keys with the same name will overwrite previously existing ones. Maybe a possibility to insert them with changed names should be implemented here? 
 ```php
-$config->add(file_get_contents('another.json'));
+$config->add('another.json');
 ```
 
 &nbsp;  
