@@ -57,7 +57,7 @@ $config->get();
 &nbsp;  
 &nbsp;  
 
-##### has
+# has
 checks wether a setting exists or not
 ```php
 $config->has('app.server.port'); // true
@@ -85,7 +85,7 @@ $config->add(file_get_contents('another.json'));
 &nbsp;  
 
 # __tostring
-returns the complete data array:
+returns the complete data serialized:
 ```php
-print_r($config); // Array
+echo unserialize($config); // Array
 ```
